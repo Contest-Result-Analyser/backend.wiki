@@ -110,7 +110,6 @@ P = Belegter Platz
     - Docker-Container
     - Build-Pipeline
 - Dennis
-    - Collaboration Platform (Gitlab)
     - VM anlegen für builds
 
 # Vorabauswertung
