@@ -113,5 +113,9 @@ P = Belegter Platz
     - Collaboration Platform (Gitlab)
     - VM anlegen für builds
 
+# Vorabauswertung
+- [HSW-Contest HF-CW](https://cloud.xxxxxxxx.xyz/index.php/f/3748446)
+- [HSW-Contest HF-SSB](https://cloud.xxxxxxxx.xyz/index.php/f/3748453)
+
 # Linksammlung
 - https://github.com/mcules/contest_result_analyzer
